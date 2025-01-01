@@ -1,6 +1,6 @@
 The ai management system is relatively simple. theirs a script called 'AI Manager' that is spawned in a scene and every NPC registers on start to the ai manager like this
 
-
+```C#
     public void RegisterWithManager()
     {
         GameObject temp = GameObject.FindGameObjectsWithTag("Manager")[0];//Only 1 manager per scene 
@@ -23,11 +23,11 @@ And on an NPC's destruction they de-register from the manager
             temp.GetComponent<AIManager>().targets.Remove(gameObject); // for the target selection system that the player uses
         }
     }
-
+```
 
 This allows the AI manager to do all the calculations when it comes to target selection for every npc. The ai manager than using a nested loop compares every object in the character list to see if they are valid targets and than pushes the result to the npc so its ai can do all the fun stuff.
 
-
+```C#
  void PushTargetData()
  {
      character = character.OrderBy(x => Random.value).ToList();
@@ -81,6 +81,7 @@ This allows the AI manager to do all the calculations when it comes to target se
          }
      }
  }
-
+```
+![AI Manager Result](https://youtu.be/05BLG37zGP8)
 
 The code should be under AI titled AI Management System
