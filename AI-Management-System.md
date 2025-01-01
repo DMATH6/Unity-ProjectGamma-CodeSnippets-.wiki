@@ -82,6 +82,9 @@ This allows the AI manager to do all the calculations when it comes to target se
      }
  }
 ```
-![AI Manager Result](https://youtu.be/05BLG37zGP8)
 
-The code should be under AI titled AI Management System
+
+
+[Video.webm](https://github.com/user-attachments/assets/c2670a46-af0a-4f5f-b43b-d9c4232c8f4f)
+
+
