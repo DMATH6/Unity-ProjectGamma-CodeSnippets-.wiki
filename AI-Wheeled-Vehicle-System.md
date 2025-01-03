@@ -1,4 +1,4 @@
-Decided on using Unitys navmesh system with as little modification as possible for wheeled vehicles. Right now this code has the AI behave like late 90's vehicles from shooters in terms of physics but for the moment part it suffices.
+Decided on using Unitys navmesh system with as little modification as possible for wheeled vehicles. Right now this code has the AI behave like late 90's vehicles from shooters in terms of physics but for the moment it suffices.
 
 ```C#
 if (NPCAIBRAIN.targetGameObject)
